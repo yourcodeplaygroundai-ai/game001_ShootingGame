@@ -1,0 +1,3 @@
+Using Python, write a computer game
+1. Create window, size is 800* 600
+2. Create a square (50 x 50), the position is (10,10)

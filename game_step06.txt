@@ -1,0 +1,21 @@
+Using Python, write a computer game
+1. Create window, size is 800* 600
+2. Create a player object, two squares are contained.
+    a) larger square is (0,150), (100,150), (100,50), (0,50)
+    b) smaller square is (25,50), (75,50), (75, 0), (25,0)
+    c) player object is (200, 450)
+    d) use a spot to locate the centre of player object
+3. Create a spot (400, 550)
+4. User can control the player oject left or right  by press arrow left and arrow right
+5. When user press "s", a bullet will emit.
+6. Set the timer at the top left hand corner and the score at the top right hand corner.
+7. Create two circles, the radius is 20 pixels  and two rectangles, 40*20.  The circles and rectangles(rotating) come from top and the x-coordinates is random.  If the y-coordinates of the circle is 550, the circle come from top again. 
+8. If the circles or the rectangles touch the player object, then the game is over.
+9. If the circle touches the bullet, then player get 1 score and the circle will come from top again.
+10. If the rectangle touches the bullet, then player get 1 score and the rectangle will come from top again.
+
+
+
+
+
+
